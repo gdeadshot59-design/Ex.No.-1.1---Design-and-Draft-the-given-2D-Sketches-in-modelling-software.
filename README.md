@@ -13,25 +13,23 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Autodesk Fusion 360 and start a new design. Choose Create Sketch to begin a two-dimensional drawing.
+2. Select the origin plane that best matches the orientation of the given sketch. Use the grid and origin as references so the geometry is placed consistently.
+3. Draw the main outline with suitable sketch tools such as Line, Circle, Arc, Rectangle or Polygon. Add the smaller features and connect the geometry carefully to match the given shape.
 
 ![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+4. Apply the required dimensions and geometric constraints to control the size and position of the features. Compare the measurements with the drawing and correct any inconsistent values.
 
 ![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Use Modify tools such as Trim, Mirror or Move to clean up and refine the sketch. Check important measurements with Inspect and make sure the profile is complete where a closed boundary is required.
 
 ![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+6. Select Finish Sketch and create a drawing from the completed design. Arrange the required views according to the ISO standard, adjust their scale and placement, then save the design and drawing.
 
 ![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
 
 ![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
 
@@ -42,6 +40,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="1102" height="762" alt="Screenshot 2026-12-07 185448" src="https://github.com/user-attachments/assets/0b044e95-cba9-463f-bcaf-60ce339b7558" />
 
 
 ## RESULT
